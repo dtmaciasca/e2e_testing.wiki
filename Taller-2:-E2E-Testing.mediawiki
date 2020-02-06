@@ -17,7 +17,7 @@
 | Sí 
 | No 
 | No 
-|  
+| No
 |-
 !Generador de configuración
 | Sí 
