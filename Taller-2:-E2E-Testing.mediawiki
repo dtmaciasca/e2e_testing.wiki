@@ -31,6 +31,12 @@
 | No 
 |  
 |-
+!Integración con Test frameworks
+|No, interno (sintaxis jasmine)
+|Jasmine, Mocha, Cucumber
+|Principalmente todos
+|Chai, Mocha, Jasmine, Jest, Cucumber
+|-
 !Sistemas operativos
 | Mac, Linux 
 | Mac, Linux, Windows 
