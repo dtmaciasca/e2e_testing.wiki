@@ -14,6 +14,8 @@ Playwright fue creado por el mismo equipo que creó Puppeteer. Su objetivo es me
 
 Por el momento Playwright se encuentra actualmente en una versión 0.9.x, con una versión estable 1.0 prevista para 2020. 
 
+* Desventajas:
+**  
 {|
 |
 !Cypress
