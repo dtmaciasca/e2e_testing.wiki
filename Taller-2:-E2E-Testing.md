@@ -1,5 +1,10 @@
 # PlayWright vs Puppeteer
 
+* PlayWright: 
+* * Compatible con los navegadores de Chromium, WebKit, Firefox and Edge
+
+* Puppeteer:
+** Compatible con Chrome
 
 | | Cypress | Protractor | Puppeteer | PlayWright |
 |--|--|--|--|--|
